@@ -26,3 +26,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 .env
+
+# exemplo de variáveis (sem segredos) pode ser versionado
+!.env.example
