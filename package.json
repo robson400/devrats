@@ -6,7 +6,9 @@
   "scripts": {
     "dev": "next dev --webpack",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test:db": "node --env-file=.env.local scripts/test-auth-flow.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.5.0",
